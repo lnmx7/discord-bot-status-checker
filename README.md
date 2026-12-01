@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-bot-status-checker) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/StatusBot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Status` `Dark Studio`
 
 ## 🚀 Setup
