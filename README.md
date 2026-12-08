@@ -2,7 +2,7 @@
 
 > A Discord bot that shows the status of the members of a chosen role and updates it automatically every 15 seconds.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-bot-status-checker) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/StatusBot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/discord-bot-status-checker) · [⬇️ Download / تحميل](https://lnmxapp.com/files/StatusBot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -38,6 +38,6 @@ node index.js
 بوت ديسكورد لعرض حالة أعضاء رتبة محددة وتحديث الحالة تلقائيًا كل 15 ثانية.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-bot-status-checker/releases)
